@@ -1,2 +1,0 @@
-Model,Entity,Precision,Recall,F1_Score
-roberta-base,Knowledge,0.5915,0.6908,0.6373
