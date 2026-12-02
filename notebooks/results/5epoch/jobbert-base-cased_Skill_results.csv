@@ -1,0 +1,2 @@
+Model,Entity,Precision,Recall,F1_Score
+jjzha/jobbert-base-cased,Skill,0.4776,0.4491,0.4629
