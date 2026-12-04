@@ -1,0 +1,2 @@
+Model,Entity,Precision,Recall,F1_Score
+Bert (Finetuned Standard),Knowledge,0.5792,0.6354,0.606
